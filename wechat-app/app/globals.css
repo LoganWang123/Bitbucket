@@ -1,0 +1,22 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html, body {
+  /* 避免固定高度导致页面无法滚动 */
+  min-height: 100%;
+}
+
+body {
+  @apply bg-gray-50 text-gray-900;
+  min-height: 100vh;              /* iOS 视窗高度 */
+  overflow-y: auto;               /* 强制启用垂直滚动 */
+  -webkit-overflow-scrolling: touch; /* iOS 惯性滚动 */
+  touch-action: pan-y;            /* 允许垂直滚动手势 */
+}
+
+a {
+  @apply text-blue-600 hover:underline;
+}
+
+

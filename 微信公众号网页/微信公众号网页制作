@@ -1,0 +1,27 @@
+制作一个网页，可以放到微信公众号菜单中，用户点击后可以发布信息，信息内容为：
+1、商品名称
+2、商品图片
+3、联系电话
+4、商品描述
+5、商品价格
+6、商家二维码
+发布后用户可以看到自己发布的信息，并可以进行编辑和删除。
+
+第二步：其他用户可以查看发布的信息，并可以进行评论。
+
+用vercel+railway部署，使用MySQL9.0数据库。
+
+MySQL链接信息如下：
+mysql://root:yeRgkdfifdqOzeERMkuDoELgqAzbQBGX@maglev.proxy.rlwy.net:30244/railway
+
+图片上传信息，使用cloudinary服务，上传到product1(保证上传前图片需要压缩，图片大小不能超过2M)：
+CloudName：dqnm7lnzr
+Key Name:Root
+API Key:498224848656653
+API Secret:b8Y3z8bTrX7wsSz6GzXMTzYPhnc
+
+github地址：https://github.com/LoganWang123/Bitbucket.git
+dragonwl@126.com
+git config user.email "dragonwl@126.com"
+账号：LoganWang123
+密码：bb617223

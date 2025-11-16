@@ -1,0 +1,12 @@
+node_modules/
+.next/
+dist/
+.turbo/
+.vercel/
+.DS_Store
+*.log
+.env
+wechat-app/.env
+coverage/
+
+
